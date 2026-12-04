@@ -15,3 +15,7 @@ git push
 git checkout master
 
 
+
+if git commit doesn't recognize me, then
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
